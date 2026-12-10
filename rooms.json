@@ -1,1 +1,628 @@
-rooms
+[
+  {
+    "id": "787c8a6f-45e3-472d-961f-1c23f990924e",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "184/3",
+    "name": "Amphi 184/3",
+    "capacity": 150,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_184_3_a9b8c7",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Lecture Algo1",
+        "group": "A1",
+        "teacher": "AGHA"
+      },
+      {
+        "day": "Monday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Lecture Algerba1",
+        "group": "A1",
+        "teacher": "BOUDERBALA"
+      },
+      {
+        "day": "Monday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Lecture Algo1",
+        "group": "B1",
+        "teacher": "CHAHBA-MOUNA"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Lecture STM",
+        "group": "A1",
+        "teacher": "Ferfera"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Lecture STM",
+        "group": "B1",
+        "teacher": "Hadj yahia"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Lecture electricity",
+        "group": "B1",
+        "teacher": "MERAOUFEL"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Lecture electricity",
+        "group": "A1",
+        "teacher": "LASLOUNI"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "History of Algeria",
+        "group": "A3",
+        "teacher": "Sediri"
+      }
+    ]
+  },
+  {
+    "id": "e4e96362-7e04-4d82-849c-851f5c0883d6",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "192/1",
+    "name": "Salle 192/1",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_192_1_b2c3d4",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "B7",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A6",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "B4",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Monday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A1",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Monday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "B8",
+        "teacher": "Hadj yahia"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A1",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "B4",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "A2/A8",
+        "teacher": "AGHA"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A6",
+        "teacher": "HABANI"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "B7",
+        "teacher": "HABANI"
+      }
+    ]
+  },
+  {
+    "id": "c1f7a2d1-394e-4e9e-87a3-2f8d6e9f1a2c",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "7/2",
+    "name": "Salle 7/2",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_7_2_d4e5f6",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B7",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B2",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B4",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Monday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "A6",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Monday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B6",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Monday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "A8",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B5",
+        "teacher": "Meraoufel"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "B3",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "A2",
+        "teacher": "hadj Benftaima"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "A1",
+        "teacher": "Haidra"
+      }
+    ]
+  },
+  {
+    "id": "a9d8c7b6-e5f4-4a3b-2c1d-0e9f8a7b6c5d",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "190/1",
+    "name": "Salle 190/1",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_190_1_f6e7d8",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "A1/A3",
+        "teacher": "AGHA"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "A4",
+        "teacher": "AZOUZ"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "A5",
+        "teacher": "AZOUZ"
+      }
+    ]
+  },
+  {
+    "id": "f5e4d3c2-b1a0-4987-8654-3210fedcba98",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "170/1",
+    "name": "Amphi 170/1",
+    "capacity": 150,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_170_1_e5f4g3",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "A7/A8",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "B1/B5",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Lecture Analysis 1",
+        "group": "B1",
+        "teacher": "BENMESBAH"
+      }
+    ]
+  },
+  {
+    "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "4/2",
+    "name": "Salle 4/2",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_4_2_h7i8j9",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "A5",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "B3",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "B4",
+        "teacher": "RAMOUL"
+      },
+      {
+        "day": "Monday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "A1",
+        "teacher": "BOUDERBALA"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "B2",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial STRM",
+        "group": "A2",
+        "teacher": "Nehal"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A3",
+        "teacher": "Ouziri"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "B3",
+        "teacher": "BOUDERBALA"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "A2",
+        "teacher": "BOUDERBALA"
+      }
+    ]
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7d8e-9f0a-1b2c3d4e5f6g",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "186/1",
+    "name": "Salle 186/1",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_186_1_k0l1m2",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "B2",
+        "teacher": "AZOUZ"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "B3",
+        "teacher": "AZOUZ"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "B6",
+        "teacher": "Belkaid"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "B8",
+        "teacher": "Belkaid"
+      },
+      {
+        "day": "Thursday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algo1",
+        "group": "B7",
+        "teacher": "Belkaid"
+      }
+    ]
+  },
+  {
+    "id": "b5c6d7e8-f9a0-b1c2-d3e4-f5a6b7c8d9e0",
+    "floor_id": "00000000-0000-0000-0000-000000000001",
+    "room_number": "6/2",
+    "name": "Salle 6/2",
+    "capacity": 30,
+    "room_type": "lecture",
+    "status": "active",
+    "qr_token": "qr_room_6_2_n3o4p5",
+    "notes": "",
+    "schedule": [
+      {
+        "day": "Sunday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Electricity",
+        "group": "A4",
+        "teacher": "Meraoufel"
+      },
+      {
+        "day": "Sunday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "B6",
+        "teacher": "BENZITOUNI"
+      },
+      {
+        "day": "Monday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "A5",
+        "teacher": "BENZITOUNI"
+      },
+      {
+        "day": "Monday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A2",
+        "teacher": "RAMOUL"
+      },
+      {
+        "day": "Monday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "B5",
+        "teacher": "BENZITOUNI"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "A6",
+        "teacher": "Dilmi"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "11:10",
+        "endTime": "12:40",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A7/B2",
+        "teacher": "Dilmi"
+      },
+      {
+        "day": "Tuesday",
+        "startTime": "12:45",
+        "endTime": "14:15",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "B2",
+        "teacher": "Dilmi"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "08:00",
+        "endTime": "09:30",
+        "isOccupied": true,
+        "module": "Tutorial Algebra",
+        "group": "A8",
+        "teacher": "Dilmi"
+      },
+      {
+        "day": "Wednesday",
+        "startTime": "09:35",
+        "endTime": "11:05",
+        "isOccupied": true,
+        "module": "Tutorial Analysis",
+        "group": "A7/B2",
+        "teacher": "Dilmi"
+      }
+    ]
+  }
+]
